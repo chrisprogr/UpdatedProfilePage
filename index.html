@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,
+    initial-scale=1.0">
+    <title>Animated Portfolio Website HTML CSS JS | ChrisCode</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <header class="header">
+        <a href="#home" class="logo">Portfolio.</a>
+
+        <div id="menu-icon" class="bx bx-menu"></div>
+
+        <nav class="navbar">
+        <a href="#home" style="--i:1;" class="active">Home</a>
+        <a href="#about" style="--i:2;">About</a>
+        <a href="#friends" style="--i:3;">Friends</a>
+        <a href="#special" style="--i:4;">Special</a>
+        <a href="#schedule" style="--i:5;">Schedule</a>
+        <a href="#moods" style="--i:6;">Moods</a>
+        <a href="#skills" style="--i:7;">Skills</a>
+        <a href="#evaluation" style="--i:8;">Impact</a>
+        <a href="#contact" style="--i:9;">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, IT's Me</h3>
+            <h1>Christopher Solis</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>I'm an Information Technology student passionate about creating modern, responsive, and user-friendly web applications. With a focus on frontend development, I enjoy turning ideas into interactive digital experiences using HTML, CSS, JavaScript, and frameworks like Django.</p>
+            <div class="social-media">
+                <a href="#" style="--i:7;"><i class='bx bxl-facebook'></i></a>
+                <a href="#" style="--i:8;"><i class='bx bxl-github'></i></a>
+                <a href="#" style="--i:9;"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#" style="--i:10;"><i class='bx bxl-linkedin'></i></a>
+            </div>
+            <a href="#" class="btn">Download CV</a>
+            
+            <!-- Theme Toggle Button -->
+            <button id="theme-toggle" class="btn theme-btn" style="margin-left: 10px;">
+                <i class='bx bx-moon'></i> Toggle Theme
+            </button>
+        </div>
+
+        <div class="home-img">
+            <img src="home.jpg" alt="Profile Picture" id="profile-image">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="aboutme.jpg" alt="About Image">
+        </div>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            <p>I'm a passionate Information Technology student with a strong interest in web development. I enjoy creating digital experiences that are both functional and visually appealing.</p>
+            <p>My journey in technology started during my high school years, and since then, I've been constantly learning and improving my skills. I believe in the power of technology to solve real-world problems and make a positive impact.</p>
+            <p>When I'm not coding, you can find me playing basketball, exploring new video games, or learning about the latest tech trends.</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- Friends Section -->
+    <section class="friends" id="friends">
+        <h2 class="section-title">My <span>Friends</span></h2>
+        <div class="friends-container">
+            <div class="friend-card">
+                <div class="friend-img">
+                    <img src="emman.jpg" alt="Finnan">
+                </div>
+                <div class="friend-info">
+                    <h3>Emman</h3>
+                    <p>Best Boi</p>
+                </div>
+            </div>
+
+            <div class="friend-card">
+                <div class="friend-img">
+                    <img src="kinse.jpg" alt="Friend 2">
+                </div>
+                <div class="friend-info">
+                    <h3>Quincy</h3>
+                    <p>Daddy</p>
+                </div>
+            </div>
+
+            <div class="friend-card">
+                <div class="friend-img">
+                    <img src="keneith.jpg" alt="Friend 3">
+                </div>
+                <div class="friend-info">
+                    <h3>Keneith</h3>
+                    <p>Tito</p>
+                </div>
+            </div>
+
+            <div class="friend-card">
+                <div class="friend-img">
+                    <img src="martin.jpg" alt="Friend 4">
+                </div>
+                <div class="friend-info">
+                    <h3>Joshua</h3>
+                    <p>Our bebeboi</p>
+                </div>
+            </div>
+
+            <div class="friend-card">
+                <div class="friend-img">
+                    <img src="flo.jpg" alt="Friend 3">
+                </div>
+                <div class="friend-info">
+                    <h3>Florentino</h3>
+                    <p>Poging handsome</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Section (Girlfriend) -->
+    <section class="special" id="special">
+        <h2 class="section-title">Special <span>Someone</span></h2>
+        <div class="special-container">
+            <div class="photo-album">
+                <div class="album-container">
+                    <div class="album-card" id="album-card">
+                        <div class="card-front">
+                            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Special Memory 1">
+                            <div class="photo-info">
+                                <h3>Our First Date</h3>
+                                <p>Click to see more memories</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <img src="https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Special Memory 2">
+                            <div class="photo-info">
+                                <h3>Beach Day</h3>
+                                <p>Click for next memory</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="album-controls">
+                    <button class="album-btn prev-btn">
+                        <i class='bx bx-chevron-left'></i>
+                    </button>
+                    <span class="photo-counter">1/3</span>
+                    <button class="album-btn next-btn">
+                        <i class='bx bx-chevron-right'></i>
+                    </button>
+                </div>
+            </div>
+            <div class="special-content">
+                <h3>My Amazing Girlfriend</h3>
+                <p>This section is dedicated to the most special person in my life. She's my biggest supporter, my best friend, and the one who makes every day brighter.</p>
+                <p>We've created so many beautiful memories together, from our first date to all the adventures that followed. Every moment with her is precious.</p>
+                <div class="memory-stats">
+                    <div class="stat">
+                        <h4>2+</h4>
+                        <p>Years Together</p>
+                    </div>
+                    <div class="stat">
+                        <h4>100+</h4>
+                        <p>Memories Made</p>
+                    </div>
+                    <div class="stat">
+                        <h4>∞</h4>
+                        <p>Love & Laughter</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <h2 class="section-title">My <span>Schedule</span></h2>
+        <div class="schedule-container">
+            <div class="schedule-content">
+                <div class="schedule-days">
+                    <div class="day-card">
+                        <h3>Monday</h3>
+                        <div class="classes">
+                            <div class="class-item">
+                                <span class="time">7:00 AM</span>
+                                <span class="subject">FLAG CEREMONY</span>
+                            </div>
+                            <div class="class-item">
+                                <span class="time">3:00 - 5:00 PM</span>
+                                <span class="subject">SPT1 with Mr. J. Altura</span>
+                                <span class="location">Comp.Lab 2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="day-card">
+                        <h3>Tuesday</h3>
+                        <div class="classes">
+                            <div class="class-item">
+                                <span class="time">9:00 - 11:00 AM</span>
+                                <span class="subject">IAS101 with Mr. V. Figueroa</span>
+                                <span class="location">Comp.Lab 1</span>
+                            </div>
+                            <div class="class-item">
+                                <span class="time">1:00 - 3:00 PM</span>
+                                <span class="subject">WS101 with Mr. J. Altura</span>
+                                <span class="location">Comp.Lab 1</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="day-card">
+                        <h3>Wednesday</h3>
+                        <div class="classes">
+                            <div class="class-item">
+                                <span class="time">10:00 AM - 12:00 NN</span>
+                                <span class="subject">SIA102 with Mr. V. Figueroa</span>
+                                <span class="location">Comp.Lab 2</span>
+                            </div>
+                            <div class="class-item">
+                                <span class="time">1:00 - 3:00 PM</span>
+                                <span class="subject">IPT102 with Mr. Jerick Barnatia</span>
+                                <span class="location">Comp.Lab 2</span>
+                            </div>
+                            <div class="class-item">
+                                <span class="time">3:00 - 5:00 PM</span>
+                                <span class="subject">PF301 with Mr. E. Villanueva</span>
+                                <span class="location">Comp.Lab 1</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="day-card">
+                        <h3>Thursday</h3>
+                        <div class="classes">
+                            <div class="class-item">
+                                <span class="time">7:00 AM - 9:00 AM</span>
+                                <span class="subject">NET102 with Mr. J. Alberto</span>
+                                <span class="location">Comp.Lab 2</span>
+                            </div>
+                            <div class="class-item">
+                                <span class="time">10:00 AM - 12:00 NN</span>
+                                <span class="subject">SPT2 with Mr. J. Altura</span>
+                                <span class="location">Comp.Lab 2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="day-card">
+                        <h3>Friday</h3>
+                        <div class="classes">
+                            <div class="class-item">
+                                <span class="time">1:30 - 4:30 PM</span>
+                                <span class="subject">GE11 with Mr. R. Millan</span>
+                                <span class="location">LP.I/R.M1 01</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="day-card free-day">
+                        <h3>Saturday</h3>
+                        <div class="classes">
+                            <div class="class-item free">
+                                <span class="subject">🎉 NO CLASSES! 🎉</span>
+                                <span class="note">Free day to relax and recharge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moods Section -->
+    <section class="moods" id="moods">
+        <h2 class="section-title">My <span>Moods</span></h2>
+        <div class="moods-container">
+            <div class="moods-cards">
+                <div class="mood-card happy-card">
+                    <div class="mood-emoji">😊</div>
+                    <h3>Happy</h3>
+                    <p>Feeling good, productive, and positive</p>
+                    <div class="mood-stats">
+                        <span class="stat-count">0</span>
+                        <span class="stat-label">times this week</span>
+                    </div>
+                    <button class="mood-btn happy-btn">I'm Happy Today!</button>
+                </div>
+
+                <div class="mood-card stressed-card">
+                    <div class="mood-emoji">😟</div>
+                    <h3>Stressed</h3>
+                    <p>Feeling overwhelmed, anxious, or pressured</p>
+                    <div class="mood-stats">
+                        <span class="stat-count">0</span>
+                        <span class="stat-label">times this week</span>
+                    </div>
+                    <button class="mood-btn stressed-btn">I'm Stressed Today</button>
+                </div>
+            </div>
+
+            <div class="mood-notes-section">
+                <h3>Today's Notes</h3>
+                <textarea class="daily-notes" placeholder="How are you feeling today? Any notes about your mood..."></textarea>
+                <div class="mood-actions">
+                    <button class="btn save-mood-btn">Save My Mood</button>
+                    <button class="btn clear-mood-btn">Clear</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fab fa-html5 html"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt css"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react react"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-bootstrap bootstrap"></i>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fab fa-node-js node"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-php php"></i>
+                        <span>PHP</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database mysql"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-python python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-fire firebase"></i>
+                        <span>Firebase</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Tools</h3>
+                <div class="skill-items">
+                    <div class="skill-item">
+                        <i class="fab fa-git git"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-github github"></i>
+                        <span>GitHub</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-figma figma"></i>
+                        <span>Figma</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-terminal"></i>
+                        <span>Command Line</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-code vscode"></i>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Evaluation & Impact Section -->
+    <section class="evaluation" id="evaluation">
+        <h2 class="section-title">Impact & <span>Evaluation</span></h2>
+        <div class="evaluation-container">
+            <!-- SDG Goals -->
+            <div class="sdg-section">
+                <h3>Alignment with Sustainable Development Goals</h3>
+                <div class="sdg-cards">
+                    <div class="sdg-card" data-sdg="9">
+                        <div class="sdg-icon">🏗️</div>
+                        <h4>SDG 9: Industry, Innovation & Infrastructure</h4>
+                        <p>Building resilient infrastructure, promoting inclusive and sustainable industrialization</p>
+                        <div class="alignment">
+                            <span class="alignment-badge">95% Alignment</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sdg-card" data-sdg="10">
+                        <div class="sdg-icon">⚖️</div>
+                        <h4>SDG 10: Reduced Inequality</h4>
+                        <p>Reducing inequality within and among countries through inclusive digital solutions</p>
+                        <div class="alignment">
+                            <span class="alignment-badge">88% Alignment</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GCE Competencies -->
+            <div class="gce-section">
+                <h3>Global Citizenship Education Competencies</h3>
+                <div class="gce-cards">
+                    <div class="gce-card" data-gce="1">
+                        <div class="gce-icon">🌍</div>
+                        <h4>GCE 1: Critical Thinking</h4>
+                        <p>Developing analytical skills to evaluate information and solve complex problems</p>
+                        <ul class="competency-list">
+                            <li>✅ Problem-solving approach</li>
+                            <li>✅ Evidence-based decisions</li>
+                            <li>✅ Innovative solutions</li>
+                        </ul>
+                    </div>
+
+                    <div class="gce-card" data-gce="4">
+                        <div class="gce-icon">🤝</div>
+                        <h4>GCE 4: Collaboration & Communication</h4>
+                        <p>Working effectively in diverse teams and communicating across cultural boundaries</p>
+                        <ul class="competency-list">
+                            <li>✅ Team projects</li>
+                            <li>✅ Cross-cultural understanding</li>
+                            <li>✅ Effective communication</li>
+                        </ul>
+                    </div>
+
+                    <div class="gce-card" data-gce="7">
+                        <div class="gce-icon">🔍</div>
+                        <h4>GCE 7: Sustainability & Ethics</h4>
+                        <p>Promoting sustainable development and ethical considerations in technology</p>
+                        <ul class="competency-list">
+                            <li>✅ Ethical coding practices</li>
+                            <li>✅ Sustainable solutions</li>
+                            <li>✅ Social responsibility</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Impact Metrics -->
+            <div class="impact-section">
+                <h3>Impact Evaluation Metrics</h3>
+                <div class="impact-grid">
+                    <div class="impact-metric">
+                        <div class="metric-value">100%</div>
+                        <div class="metric-label">Inclusive Design</div>
+                        <p>Accessible to users with diverse abilities and backgrounds</p>
+                    </div>
+
+                    <div class="impact-metric">
+                        <div class="metric-value">95%</div>
+                        <div class="metric-label">Creative Innovation</div>
+                        <p>Original solutions addressing real-world challenges</p>
+                    </div>
+
+                    <div class="impact-metric">
+                        <div class="metric-value">90%</div>
+                        <div class="metric-label">Social Impact</div>
+                        <p>Positive contribution to community and society</p>
+                    </div>
+
+                    <div class="impact-metric">
+                        <div class="metric-value">88%</div>
+                        <div class="metric-label">Technical Excellence</div>
+                        <p>Robust, scalable, and maintainable solutions</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Achievements -->
+            <div class="achievements-section">
+                <h3>Key Achievements & Recognition</h3>
+                <div class="achievements-list">
+                    <div class="achievement-item">
+                        <span class="achievement-icon">🏆</span>
+                        <div class="achievement-content">
+                            <h4>Inclusive Design Champion</h4>
+                            <p>Recognized for creating accessible web solutions that serve diverse user groups including people with disabilities</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <span class="achievement-icon">💡</span>
+                        <div class="achievement-content">
+                            <h4>Innovation Award</h4>
+                            <p>Awarded for creative problem-solving and innovative approaches to sustainable development challenges</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <span class="achievement-icon">🤝</span>
+                        <div class="achievement-content">
+                            <h4>Community Impact</h4>
+                            <p>Successfully implemented solutions that bridge digital divides and promote equal opportunities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name">
+                    <span class="error-message" id="name-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password (for demo)</label>
+                    <input type="password" id="password" name="password" placeholder="Your Password">
+                    <span class="error-message" id="password-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Your Message" rows="5"></textarea>
+                    <span class="error-message" id="message-error"></span>
+                </div>
+                
+                <button type="submit" class="btn submit-btn">Send Message</button>
+                <div id="form-feedback" class="form-feedback"></div>
+            </form>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>christopher.solis@example.com</p>
+                <a href="mailto:christopher.solis@example.com" class="contact-link">Send Message</a>
+            </div>
+
+            <div class="contact-info">
+                <i class="fas fa-phone"></i>
+                <h3>Phone</h3>
+                <p>+1 (555) 123-4567</p>
+                <a href="tel:+15551234567" class="contact-link">Call Now</a>
+            </div>
+
+            <div class="contact-info">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Location</h3>
+                <p>New York, USA</p>
+                <a href="#" class="contact-link">View Map</a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <h3>Follow Me</h3>
+            <div class="social-media" style="justify-content: center;">
+                <a href="#" style="--i:7;"><i class='bx bxl-facebook'></i></a>
+                <a href="#" style="--i:8;"><i class='bx bxl-github'></i></a>
+                <a href="#" style="--i:9;"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#" style="--i:10;"><i class='bx bxl-linkedin'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2023 Christopher Solis. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
